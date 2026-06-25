@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>筌鎰實業 | 硬體實體化夥伴</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tech: {
+                            dark: '#0f172a',
+                            card: '#1e293b',
+                            blue: '#3b82f6',
+                            cyan: '#06b6d4',
+                            alert: '#f59e0b'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'PingFang SC', 'Microsoft JhengHei', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-gradient {
+            background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .graph-line {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: drawLine 2s ease-out forwards;
+        }
+        @keyframes drawLine {
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+</head>
+<body class="bg-tech-dark text-slate-300 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-tech-blue to-tech-cyan rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg">CY</div>
+                <span class="text-white font-bold text-lg tracking-wide">筌鎰實業 <span class="text-slate-500 font-normal text-sm hidden sm:inline">| Chuen Yi Industrial</span></span>
+            </div>
+            <a href="#contact" class="text-sm font-medium text-tech-cyan hover:text-white transition-colors">聯絡我們</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden pt-32 pb-20 border-b border-slate-800">
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#3b82f6 1px, transparent 1px); background-size: 32px 32px;"></div>
+        
+        <div class="max-w-6xl mx-auto px-6 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tech-card border border-slate-700 text-sm font-medium mb-6">
+                <span class="w-2 h-2 rounded-full bg-tech-cyan animate-pulse"></span>
+                您的專屬外掛硬體團隊
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight tracking-tight mb-6">
+                你想做一個____嗎？<br class="hidden md:block"> 
+                把硬體落地的<span class="text-gradient">困擾交給我們。</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-8 leading-relaxed">
+                告別發包黑盒子👋告別製作焦慮👋<br>我們透過 <strong class="text-white">DFM 製造轉譯</strong> 與 <strong class="text-white">進度可視化</strong>，<br>將您的想法與設計，穩固地轉化為可驗證的金屬結構件。
+            </p>
+        </div>
+    </header>
+
+    <!-- Pain Points Section -->
+    <section class="py-20 bg-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">硬體研發的隱形痛點，您中了幾項？</h2>
+                <div class="w-20 h-1 bg-tech-alert mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-tech-card p-8 rounded-2xl border border-slate-700">
+                    <div class="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center text-tech-alert text-2xl mb-6">
+                        <i class="fas fa-triangle-exclamation"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">圖面失真，實體裝不起來？</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        CAD 設計往往難以完美呈現材料的物理特性。實際應付材料時，折彎回彈與應力變形常導致公差干涉，心血只能整批報廢重來。
+                    </p>
+                </div>
+                <div class="bg-tech-card p-8 rounded-2xl border border-slate-700">
+                    <div class="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center text-tech-alert text-2xl mb-6">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">進度黑箱，專案嚴重空轉？</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        發包後進度不明，往往到了交件當天才發現彼此有溝通上的誤會。來回修改不僅消耗預算，更讓後續測試排程大亂。
+                    </p>
+                </div>
+                <div class="bg-tech-card p-8 rounded-2xl border border-slate-700">
+                    <div class="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center text-tech-alert text-2xl mb-6">
+                        <i class="fas fa-users-slash"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">懂核心技術，卻缺機構溝通者？</h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        團隊內無人能進行有效的工程溝通，AI 輔助也只能提供理論補充。缺乏實務經驗的落差，無形中大幅增加了溝通與開發成本。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions & Graph Section -->
+    <section class="py-20 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">我們的解法：製造確定性 × 進度可控性</h2>
+                <p class="text-lg text-slate-400">您想法與設計，我們負責將它「實體化」。從圖面到實體，為您建立最穩固的防護網。</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="flex gap-4 p-6 bg-tech-card rounded-2xl border border-slate-700">
+                        <div class="flex-shrink-0 text-tech-blue text-3xl mt-1"><i class="fas fa-search-plus"></i></div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white mb-1">1. DFM 製造可行性轉譯</h3>
+                            <p class="text-slate-400 text-sm">打樣前的防禦機制。在動工前揪出應力集中與干涉區，確保硬體骨架具備絕對穩固性。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-6 bg-tech-card rounded-2xl border border-slate-700">
+                        <div class="flex-shrink-0 text-tech-blue text-3xl mt-1"><i class="fas fa-chart-line"></i></div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white mb-1">2. 專案進度可視化</h3>
+                            <p class="text-slate-400 text-sm">將打樣拆解為明確節點。您不需要聲聲催促，隨時都能掌握專案處理階段。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-6 bg-tech-card rounded-2xl border border-slate-700">
+                        <div class="flex-shrink-0 text-tech-blue text-3xl mt-1"><i class="fas fa-cogs"></i></div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white mb-1">3. 整合式實體交付</h3>
+                            <p class="text-slate-400 text-sm">由單一窗口調度最適合的製造資源，最終交付符合需求規格與穩固性評估的金屬結構件。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cost Graph -->
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-700 shadow-xl">
+                    <h4 class="text-white font-bold mb-6 text-center">為什麼需要 DFM 轉譯？<br><span class="text-sm text-slate-400 font-normal">越晚發現設計盲區，修改成本呈指數上升</span></h4>
+                    <div class="relative h-64 w-full">
+                        <div class="absolute -left-4 top-1/2 -translate-y-1/2 -rotate-90 text-xs text-slate-500">修改成本 (Cost)</div>
+                        <div class="absolute bottom-[-20px] left-1/2 -translate-x-1/2 text-xs text-slate-500">開發階段 (Time)</div>
+                        
+                        <svg class="w-full h-full" viewBox="0 0 400 200" preserveAspectRatio="none">
+                            <line x1="0" y1="200" x2="400" y2="200" stroke="#334155" stroke-width="2"/>
+                            <line x1="0" y1="0" x2="0" y2="200" stroke="#334155" stroke-width="2"/>
+                            
+                            <rect x="0" y="0" width="130" height="200" fill="#3b82f6" fill-opacity="0.1" />
+                            <text x="65" y="20" fill="#3b82f6" font-size="12" text-anchor="middle">圖面檢視期</text>
+                            
+                            <text x="200" y="20" fill="#64748b" font-size="12" text-anchor="middle">打樣試作期</text>
+                            <text x="330" y="20" fill="#f59e0b" font-size="12" text-anchor="middle">測試落地期</text>
+
+                            <path class="graph-line" d="M 0 190 Q 200 180 400 20" fill="none" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                            
+                            <circle cx="65" cy="185" r="5" fill="#3b82f6" />
+                            <circle cx="200" cy="155" r="5" fill="#f59e0b" />
+                            <circle cx="370" cy="50" r="5" fill="#ef4444" />
+                        </svg>
+                        
+                        <div class="absolute top-[80px] left-[15px] bg-tech-blue/20 text-tech-blue text-[10px] px-2 py-1 rounded border border-tech-blue/30">
+                            我們在這裡為您攔截風險
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities & Industries Section (Adjusted for Pragmatism) -->
+    <section class="py-20 bg-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">應對不同場景的結構落地需求</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">不盲目追求過度設計。我們濃縮經驗與智慧，依據現實與您的需求，<br>為您的圖面提供最務實、好組裝的金屬結構解法。</p>
+		<!-- Product Keywords Tags -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <span class="px-3 py-1 rounded bg-slate-800 border border-slate-700 text-tech-cyan text-sm"><i class="fas fa-check mr-1"></i> 金屬防護外殼</span>
+                <span class="px-3 py-1 rounded bg-slate-800 border border-slate-700 text-tech-cyan text-sm"><i class="fas fa-check mr-1"></i> 載體關節與固定座</span>
+                <span class="px-3 py-1 rounded bg-slate-800 border border-slate-700 text-tech-cyan text-sm"><i class="fas fa-check mr-1"></i> 硬體結構骨架</span>
+            </div>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Visual Model Concept (Fixed CSS for clipping) -->
+                <div class="bg-tech-card rounded-2xl border border-slate-700 h-[450px] relative flex items-center justify-center">
+                    <!-- The 3D Cube Graphic -->
+                    <div class="relative w-48 h-48 border-4 border-slate-600 rounded-lg flex items-center justify-center bg-slate-800 transform rotate-12 shadow-2xl z-10">
+                        <i class="fas fa-cube text-6xl text-slate-500"></i>
+                    </div>
+
+                    <!-- Callout Labels -->
+                    <div class="absolute top-[15%] left-[10%] flex flex-col items-start z-20">
+                        <span class="bg-tech-blue text-white text-sm px-3 py-1.5 rounded shadow-lg">特殊地形模組化固定座</span>
+                        <svg class="w-16 h-16 ml-8 mt-1" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <line x1="0" y1="0" x2="100" y2="100" stroke="#3b82f6" stroke-width="2"/>
+                        </svg>
+                    </div>
+
+                    <div class="absolute bottom-[20%] right-[5%] flex flex-col items-end z-20">
+                        <span class="bg-tech-cyan text-white text-sm px-3 py-1.5 rounded shadow-lg">動態關節穩固設計</span>
+                        <svg class="w-16 h-16 mr-8 mb-1" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <line x1="100" y1="100" x2="0" y2="0" stroke="#06b6d4" stroke-width="2"/>
+                        </svg>
+                    </div>
+
+                    <div class="absolute bottom-[10%] left-[15%] flex flex-col items-start z-20">
+                        <span class="bg-tech-alert text-white text-sm px-3 py-1.5 rounded shadow-lg">防呆組裝與防錯設計</span>
+                        <svg class="w-16 h-16 ml-10 mb-1" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <line x1="0" y1="100" x2="100" y2="0" stroke="#f59e0b" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Applications List (Pragmatic wording & Keywords injected) -->
+                <div class="space-y-4">
+                    <div class="p-5 bg-slate-800/50 rounded-xl border border-slate-700/50 hover:border-tech-cyan/50 transition-colors">
+                        <h4 class="text-tech-cyan font-bold mb-1"><i class="fas fa-bolt w-6 text-center"></i> 能源工程</h4>
+                        <p class="text-sm text-slate-400 mb-2">特殊地形適應與模組化固定座設計。</p>
+                        <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">常見：山區太陽能支架、戶外防護外殼</span>
+                    </div>
+                    <div class="p-5 bg-slate-800/50 rounded-xl border border-slate-700/50 hover:border-tech-cyan/50 transition-colors">
+                        <h4 class="text-tech-cyan font-bold mb-1"><i class="fas fa-industry w-6 text-center"></i> 工業自動化設備</h4>
+                        <p class="text-sm text-slate-400 mb-2">因應現場缺工的快裝骨架，與狹小空間防呆組立。</p>
+                        <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">常見：機構鎖附件、硬體骨架</span>
+                    </div>
+                    <div class="p-5 bg-slate-800/50 rounded-xl border border-slate-700/50 hover:border-tech-cyan/50 transition-colors">
+                        <h4 class="text-tech-cyan font-bold mb-1"><i class="fas fa-wheelchair w-6 text-center"></i> 移動載具與輔具骨架</h4>
+                        <p class="text-sm text-slate-400 mb-2">輔具等承重且輕盈的金屬結構件，專注動態應力承受</p>
+                        <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">常見：移位機承重關節、無障礙設施五金</span>
+                    </div>
+                    <div class="p-5 bg-slate-800/50 rounded-xl border border-slate-700/50 hover:border-tech-cyan/50 transition-colors">
+                        <h4 class="text-tech-cyan font-bold mb-1"><i class="fas fa-tractor w-6 text-center"></i> 農業工程</h4>
+                        <p class="text-sm text-slate-400 mb-2">戶外耐候防鏽與易拆裝結構拉鋸。</p>
+                        <span class="text-xs text-slate-500 bg-slate-800 px-2 py-1 rounded">常見：感測器載體立桿、無人機具固定座</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conversational CTA Section -->
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-tech-card to-tech-dark z-0"></div>
+        
+        <div class="max-w-3xl mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6 leading-tight">
+                手邊已經有 CAD 圖或草圖了嗎？<br>讓我們聊聊如何讓它踏實落地。
+            </h2>
+            <p class="text-lg text-slate-400 mb-10 leading-relaxed">
+                沒有推銷，只有務實的工程交流。<br>
+                無論您正為了公差干涉頭痛，還是想確認加工可行性，<br>
+                帶上您的圖面，歡迎找我們喝杯茶一起探討。
+            </p>
+            
+            <div class="bg-slate-900/80 p-8 rounded-2xl border border-slate-700 inline-block text-left shadow-2xl w-full max-w-md">
+                <div class="flex items-center gap-4 mb-6 border-b border-slate-700 pb-6">
+                    <div class="w-16 h-16 rounded-full bg-slate-700 border-2 border-tech-blue flex items-center justify-center text-2xl text-slate-400">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <div>
+                        <div class="text-sm text-tech-cyan font-bold mb-1">硬體交流窗口</div>
+                        <div class="font-bold text-white text-xl">Tammy Chang</div>
+                        <div class="text-xs text-slate-400 mt-1">筌鎰實業有限公司</div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <a href="mailto:ccj.tammy@gmail.com" class="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-800 transition-colors group border border-transparent hover:border-slate-700">
+                        <div class="w-12 h-12 rounded-full bg-tech-card flex items-center justify-center text-slate-400 group-hover:text-tech-blue group-hover:bg-blue-900/30 transition-colors">
+                            <i class="fas fa-envelope text-lg"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-500 font-medium mb-1">寄信討論交流</div>
+                            <div class="font-medium text-slate-300 group-hover:text-white">ccj.tammy@gmail.com</div>
+                        </div>
+                    </a>
+                    
+                    <a href="tel:0425631185" class="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-800 transition-colors group border border-transparent hover:border-slate-700">
+                        <div class="w-12 h-12 rounded-full bg-tech-card flex items-center justify-center text-slate-400 group-hover:text-tech-blue group-hover:bg-blue-900/30 transition-colors">
+                            <i class="fas fa-phone text-lg"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-500 font-medium mb-1">來電預約喝茶</div>
+                            <div class="font-medium text-slate-300 group-hover:text-white">0965-602130</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-8 text-center border-t border-slate-800">
+        <p class="text-slate-600 text-sm">&copy; 2026 筌鎰實業有限公司 (Chuen Yi Industrial). All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
